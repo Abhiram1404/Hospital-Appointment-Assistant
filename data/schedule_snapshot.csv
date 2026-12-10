@@ -1,0 +1,89 @@
+# Exported 2026-12-09T18:00 from the scheduling system. Read-only snapshot; live data is in hospital.db.
+slot_id,doctor,department,campus,start_at,status
+S-9001,Dr. Neha Bansal,Dermatology,Eastfield,2026-12-09T15:00,open
+S-9101,Dr. Pooja Desai,Dermatology,Northgate,2026-12-10T13:00,open
+S-9002,Dr. Neha Bansal,Dermatology,Eastfield,2026-12-11T10:00,open
+S-9003,Dr. Arjun Rao,Dermatology,Eastfield,2026-12-11T11:00,open
+S-9007,Dr. Neha Bansal,Dermatology,Eastfield,2026-12-11T14:00,blocked
+S-9004,Dr. Neha Bansal,Dermatology,Eastfield,2026-12-11T16:30,open
+S-9538,Dr. Suresh Iyer,Orthopedics,Riverside,2026-12-12T09:00,booked
+S-9541,Dr. Suresh Iyer,Orthopedics,Riverside,2026-12-12T09:30,open
+S-9544,Dr. Nandini Ghosh,General Medicine,Riverside,2026-12-12T10:30,open
+S-9301,Dr. Lata Krishnan,Cardiology,Northgate,2026-12-12T11:00,open
+S-9550,Dr. Meghna Pai,Pediatrics,Riverside,2026-12-12T11:00,booked
+S-9534,Dr. Vikram Sethi,Dermatology,Riverside,2026-12-12T12:00,open
+S-9503,Dr. Kavita Menon,General Medicine,Northgate,2026-12-13T09:30,booked
+S-9518,Dr. Imran Qureshi,Orthopedics,Northgate,2026-12-13T09:30,booked
+S-9005,Dr. Neha Bansal,Dermatology,Eastfield,2026-12-14T09:30,open
+S-9401,Dr. Kavita Menon,General Medicine,Northgate,2026-12-14T11:30,booked
+S-9524,Dr. Ritu Malhotra,Pediatrics,Northgate,2026-12-14T16:00,booked
+S-9532,Dr. Vikram Sethi,Dermatology,Riverside,2026-12-15T11:30,booked
+S-9006,Dr. Neha Bansal,Dermatology,Eastfield,2026-12-15T12:00,open
+S-9302,Dr. Lata Krishnan,Cardiology,Northgate,2026-12-15T15:00,open
+S-9201,Dr. Sameer Kulkarni,Cardiology,Riverside,2026-12-16T09:00,open
+S-9533,Dr. Vikram Sethi,Dermatology,Riverside,2026-12-16T11:00,open
+S-9522,Dr. Ritu Malhotra,Pediatrics,Northgate,2026-12-16T11:30,booked
+S-9507,Dr. Lata Krishnan,Cardiology,Northgate,2026-12-17T09:30,open
+S-9508,Dr. Lata Krishnan,Cardiology,Northgate,2026-12-17T10:30,open
+S-9515,Dr. Imran Qureshi,Orthopedics,Northgate,2026-12-17T12:30,booked
+S-9202,Dr. Sameer Kulkarni,Cardiology,Riverside,2026-12-17T14:30,open
+S-9556,Dr. Farhan Ali,Cardiology,Eastfield,2026-12-17T15:30,open
+S-9548,Dr. Meghna Pai,Pediatrics,Riverside,2026-12-17T16:00,open
+S-9563,Dr. Anjali Rao,General Medicine,Eastfield,2026-12-17T16:00,open
+S-9203,Dr. Sameer Kulkarni,Cardiology,Riverside,2026-12-18T10:00,booked
+S-9501,Dr. Kavita Menon,General Medicine,Northgate,2026-12-18T11:00,booked
+S-9525,Dr. Sameer Kulkarni,Cardiology,Riverside,2026-12-18T11:00,open
+S-9517,Dr. Imran Qureshi,Orthopedics,Northgate,2026-12-18T11:30,open
+S-9512,Dr. Lata Krishnan,Cardiology,Northgate,2026-12-18T12:30,open
+S-9543,Dr. Nandini Ghosh,General Medicine,Riverside,2026-12-18T12:30,open
+S-9545,Dr. Nandini Ghosh,General Medicine,Riverside,2026-12-18T15:30,open
+S-9547,Dr. Nandini Ghosh,General Medicine,Riverside,2026-12-19T11:00,booked
+S-9519,Dr. Ritu Malhotra,Pediatrics,Northgate,2026-12-19T14:30,booked
+S-9529,Dr. Sameer Kulkarni,Cardiology,Riverside,2026-12-20T11:00,booked
+S-9516,Dr. Imran Qureshi,Orthopedics,Northgate,2026-12-20T12:30,open
+S-9554,Dr. Farhan Ali,Cardiology,Eastfield,2026-12-20T15:30,booked
+S-9008,Dr. Neha Bansal,Dermatology,Eastfield,2026-12-21T09:00,open
+S-9520,Dr. Ritu Malhotra,Pediatrics,Northgate,2026-12-21T10:00,open
+S-9526,Dr. Sameer Kulkarni,Cardiology,Riverside,2026-12-21T10:30,open
+S-9555,Dr. Farhan Ali,Cardiology,Eastfield,2026-12-21T16:30,booked
+S-9009,Dr. Neha Bansal,Dermatology,Eastfield,2026-12-22T12:30,open
+S-9552,Dr. Meghna Pai,Pediatrics,Riverside,2026-12-23T09:30,open
+S-9502,Dr. Kavita Menon,General Medicine,Northgate,2026-12-23T12:00,open
+S-9511,Dr. Lata Krishnan,Cardiology,Northgate,2026-12-23T14:00,open
+S-9559,Dr. Farhan Ali,Cardiology,Eastfield,2026-12-23T14:00,open
+S-9551,Dr. Meghna Pai,Pediatrics,Riverside,2026-12-23T15:00,open
+S-9537,Dr. Suresh Iyer,Orthopedics,Riverside,2026-12-24T10:00,open
+S-9521,Dr. Ritu Malhotra,Pediatrics,Northgate,2026-12-24T10:30,open
+S-9530,Dr. Vikram Sethi,Dermatology,Riverside,2026-12-24T16:00,open
+S-9570,Dr. Karan Bhatia,Orthopedics,Eastfield,2026-12-25T09:00,open
+S-9546,Dr. Nandini Ghosh,General Medicine,Riverside,2026-12-26T10:00,open
+S-9540,Dr. Suresh Iyer,Orthopedics,Riverside,2026-12-26T14:00,open
+S-9562,Dr. Anjali Rao,General Medicine,Eastfield,2026-12-26T15:30,open
+S-9505,Dr. Kavita Menon,General Medicine,Northgate,2026-12-27T14:30,open
+S-9567,Dr. Karan Bhatia,Orthopedics,Eastfield,2026-12-28T09:00,open
+S-9536,Dr. Suresh Iyer,Orthopedics,Riverside,2026-12-29T09:30,open
+S-9523,Dr. Ritu Malhotra,Pediatrics,Northgate,2026-12-29T11:00,open
+S-9531,Dr. Vikram Sethi,Dermatology,Riverside,2026-12-30T10:30,open
+S-9542,Dr. Nandini Ghosh,General Medicine,Riverside,2026-12-31T10:30,open
+S-9509,Dr. Lata Krishnan,Cardiology,Northgate,2026-12-31T16:30,open
+S-9539,Dr. Suresh Iyer,Orthopedics,Riverside,2027-01-01T10:00,booked
+S-9528,Dr. Sameer Kulkarni,Cardiology,Riverside,2027-01-01T11:00,open
+S-9568,Dr. Karan Bhatia,Orthopedics,Eastfield,2027-01-01T14:30,booked
+S-9560,Dr. Anjali Rao,General Medicine,Eastfield,2027-01-01T16:00,open
+S-9527,Dr. Sameer Kulkarni,Cardiology,Riverside,2027-01-02T09:30,booked
+S-9571,Dr. Karan Bhatia,Orthopedics,Eastfield,2027-01-02T14:00,open
+S-9561,Dr. Anjali Rao,General Medicine,Eastfield,2027-01-02T15:30,booked
+S-9506,Dr. Kavita Menon,General Medicine,Northgate,2027-01-04T10:00,open
+S-9569,Dr. Karan Bhatia,Orthopedics,Eastfield,2027-01-04T16:30,booked
+S-9535,Dr. Vikram Sethi,Dermatology,Riverside,2027-01-05T16:30,open
+S-9566,Dr. Karan Bhatia,Orthopedics,Eastfield,2027-01-05T16:30,open
+S-9549,Dr. Meghna Pai,Pediatrics,Riverside,2027-01-07T11:00,open
+S-9558,Dr. Farhan Ali,Cardiology,Eastfield,2027-01-07T11:00,open
+S-9510,Dr. Lata Krishnan,Cardiology,Northgate,2027-01-07T14:30,booked
+S-9565,Dr. Anjali Rao,General Medicine,Eastfield,2027-01-08T11:00,open
+S-9564,Dr. Anjali Rao,General Medicine,Eastfield,2027-01-09T10:00,booked
+S-9504,Dr. Kavita Menon,General Medicine,Northgate,2027-01-09T11:00,open
+S-9514,Dr. Imran Qureshi,Orthopedics,Northgate,2027-01-09T11:30,booked
+S-9557,Dr. Farhan Ali,Cardiology,Eastfield,2027-01-09T12:30,open
+S-9553,Dr. Meghna Pai,Pediatrics,Riverside,2027-01-09T16:00,open
+S-9513,Dr. Imran Qureshi,Orthopedics,Northgate,2027-01-09T16:30,open

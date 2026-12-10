@@ -1,0 +1,12 @@
+.venv
+__pycache__
+*.pyc
+.git
+.qdrant
+.ollama
+.lancedb
+.chroma
+.weaviate
+out
+evals
+.env

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.qdrant/
+.qdrant-initialized
+.ollama/
+.lancedb/
+.chroma/
+.weaviate/
+out/**/*.json
+*.log
+snapshots/*
+!snapshots/.gitkeep
